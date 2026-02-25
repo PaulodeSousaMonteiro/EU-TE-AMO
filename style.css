@@ -29,12 +29,12 @@ body{
 .bolhas span{
     width: 20px;
     height: 20px;
-    background: #DCE7F2;
+    background: #E6396A;
     margin: 0 4px;
     border-radius: 50%;
-    box-shadow: 0 0 0 10px #F5F7FA30,
-    0 0 10px #F5F7FA80,
-    0 0 10px #F5F7FA;
+    box-shadow: 0 0 0 10px #E6396A30,
+    0 0 10px #E6396A80,
+    0 0 10px #E6396A;
     animation: animar calc(150s / var(--i)) linear infinite;
 }
 @keyframes animar{
