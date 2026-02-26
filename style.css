@@ -147,11 +147,11 @@ nav a:hover{
     transform: translateY(0);
 }
 .item.left .card{
-    margin-right: 60px;
+    margin-right: 40px;
 }
 
 .item.right .card{
-    margin-left: 60px;
+    margin-left: 40px;
 }
 .carta{
     margin: 100px auto;
